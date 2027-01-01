@@ -1,0 +1,28 @@
+:root {
+  --tab-border-radius: 0px !important;
+  --panel-border-radius: 0px !important;
+  --arrowpanel-border-radius: 0px !important;
+  --border-radius-small: 0px !important;
+  --border-radius-medium: 0px !important;
+  --border-radius-large: 0px !important;
+  --border-radius-xlarge: 0px !important;
+  --toolbarbutton-border-radius: 0px !important;
+  --urlbar-inner-border-radius: 0px !important;
+}
+
+window,
+#main-window,
+#navigator-toolbox,
+#TabsToolbar,
+#nav-bar,
+#urlbar-background,
+#urlbar,
+.tab-background,
+.tab-stack,
+.tab-content,
+.toolbarbutton-1,
+menupopup,
+panel,
+tooltip {
+  border-radius: 0px !important;
+}

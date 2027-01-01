@@ -1,0 +1,85 @@
+===[ im a noob so... i made this for me :> ]===
+    (its in pt-br because im brasilian XD)
+
+\\ Files and Dir 
+pwd     | Mostra o diretório atual 
+ls      | Lista arquivos e diretórios 
+cd      | Entra em um diretório
+cd ..   | Volta um nível 
+mkdir   | Cria um diretório 
+mkdir -p| Cria diretórios intermediários também  
+rmdir   | Remove diretório vazio 
+cp      | Copia arquivos
+cp -r   | Copia diretório e conteúdo 
+mv      | Move ou renomeia arquivos/diretórios 
+rm      | Remove arquivo 
+rm -r   | Remove diretório e conteúdo 
+find    | Procura arquivos e diretórios 
+tree    | Mostra a estrutura em árvore (pode precisar instalar) 
+cat >   | Cria arquivo
+
+
+\\ Compactar e descompactar
+
+1. ARQUIVOS TAR
+Listar o conteúdo:
+  tar -tf arquivo.tar
+Extrair:
+  tar -xf arquivo.tar
+Criar um arquivo TAR:
+  tar -cf arquivo.tar pasta/
+
+
+2. ARQUIVOS TAR.GZ OU TGZ
+Listar o conteúdo:
+  tar -tzf arquivo.tar.gz
+Extrair:
+  tar -xzf arquivo.tar.gz
+Criar um arquivo TAR.GZ:
+  tar -czf arquivo.tar.gz pasta/
+Para um arquivo .tgz, o comando é igual:
+  tar -czf arquivo.tgz pasta/
+
+
+3. ARQUIVOS TAR.XZ
+Listar o conteúdo:
+  tar -tJf arquivo.tar.xz
+Extrair:
+  tar -xJf arquivo.tar.xz
+Criar um arquivo TAR.XZ:
+  tar -cJf arquivo.tar.xz pasta/
+
+
+4. ARQUIVOS ZIP
+Listar o conteúdo:
+  unzip -l arquivo.zip
+Extrair:
+  unzip arquivo.zip
+Extrair para um diretório específico:
+  unzip arquivo.zip -d ~/Documentos
+Criar um arquivo ZIP com um diretório e seu conteúdo:
+  zip -r arquivo.zip pasta/
+
+
+5. ARQUIVOS 7Z
+Listar o conteúdo:
+  7z l arquivo.7z
+Extrair:
+  7z x arquivo.7z
+Criar um arquivo 7Z:
+  7z a arquivo.7z pasta/
+
+
+\\ Extrair para um local especifico
+
+Use a opção -C para indicar o diretório de destino:
+  tar -xzf arquivo.tar.gz -C ~/Documentos
+
+\\legendas tar
+  -c  cria um arquivo compactado
+  -x  extrai arquivos
+  -t  lista o conteúdo
+  -f  indica o nome do arquivo
+  -z  usa gzip, comum em arquivos .tar.gz
+  -J  usa xz, comum em arquivos .tar.xz
+

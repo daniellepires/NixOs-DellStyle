@@ -1,0 +1,10 @@
+-=- Patches -=-
+
+sudo nano /home/dell/.config/fastfetch/config.jsonc
+
+sudo nano /home/dell/.config/kitty/kitty.conf
+
+sudo nano /home/dell/.config/mozilla/firefox/dtfby8uv.default/chrome/userChrome.css
+
+sudo nano ~/nixos-config/home.nix
+
