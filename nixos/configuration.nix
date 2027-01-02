@@ -13,6 +13,9 @@ nixpkgs.config.allowUnfree = true;
 #time zone
 time.timeZone = "America/Sao_Paulo";
 
+#nix settings
+nix.settings.experimental-features = [ "nix-command" "flakes" ];
+
 #home manager stuff :)
 home-manager.users.dell = { pkgs, ... }: {
  home.stateVersion = "26.05";
@@ -26,16 +29,7 @@ services.xserver.desktopManager.xfce.enable = true;
 services.displayManager.defaultSession = "xfce";
 
 #apps (u.u)
- environment.systemPackages = with pkgs; [
- kitty
- firefox
- git
- geany
- python313
- fastfetch
- localsend
- libresprite
- pavucontrol
+  environment.systemPackages = with pkgs; [
  
  ];
 
